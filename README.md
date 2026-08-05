@@ -12,13 +12,13 @@ I'm an AI/ML Engineer with experience in building enterprise AI solutions for th
 - 🔍 Build RAG-based AI systems
 - ⚡ Develop REST APIs using FastAPI
 
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-- **Languages:** Python, SQL
-- **AI/ML:** Generative AI, LLMs, NLP, RAG, Prompt Engineering
-- **Frameworks:** LangChain, FastAPI
-- **Models:** Google Gemini, OpenAI
-- **Tools:** Git, Docker, Snowflake
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,docker,git,github,vscode" />
+</p>
+
+**AI/ML:** LangChain • RAG • LLMs • Prompt Engineering • NLP • Gemini • OpenAI
 
 ### 🌱 Currently Learning
 
