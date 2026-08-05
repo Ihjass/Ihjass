@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi there! 👋 I'm Ihjass Thasbekha
 
-<!--
-**Ihjass/Ihjass** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## AI/ML Engineer | Applied AI | Generative AI
 
-Here are some ideas to get you started:
+I'm an AI/ML Engineer with experience in building enterprise AI solutions for the financial domain. My interests include Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Intelligent Document Processing, and AI-powered applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I Do
+
+- 🤖 Build AI/ML solutions using Python
+- 🧠 Develop Generative AI and LLM applications
+- 📄 Work on Intelligent Document Processing and NLP
+- 🔍 Build RAG-based AI systems
+- ⚡ Develop REST APIs using FastAPI
+
+### 🛠️ Tech Stack
+
+- **Languages:** Python, SQL
+- **AI/ML:** Generative AI, LLMs, NLP, RAG, Prompt Engineering
+- **Frameworks:** LangChain, FastAPI
+- **Models:** Google Gemini, OpenAI
+- **Tools:** Git, Docker, Snowflake
+
+### 🌱 Currently Learning
+
+- AI Agents
+- LangGraph
+- Production AI Systems
+- Advanced RAG Architectures
+
+### 📫 Connect With Me
+
+- 💼 LinkedIn: www.linkedin.com/in/ihjass-thasbekha-i
+- 📧 Email: ihjassthasbekha@gmail.com
+
+---
+
+⭐ *Always learning. Always building. Always exploring AI.*
